@@ -24,3 +24,4 @@
   * CLAUDE.md 
   * Rules (`.claude/rules/`)
   * Auto-memory
+* [Choose a permission mode](https://code.claude.com/docs/en/permission-modes)
