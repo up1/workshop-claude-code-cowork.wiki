@@ -10,6 +10,8 @@
   * Location in project `./CLAUDE.md or ./.claude/CLAUDE.md`
   * [Example](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md)
   * [Write an effective CLAUDE.md](https://code.claude.com/docs/en/best-practices#write-an-effective-claude-md)
+* Rules
+  * https://code.claude.com/docs/en/memory#organize-rules-with-claude/rules/
 * Modes
 * Context
 * Tools or MCP
