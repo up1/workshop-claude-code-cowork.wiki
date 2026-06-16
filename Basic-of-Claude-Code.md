@@ -7,6 +7,7 @@
   * Sonnet
   * Haiku
 * CLAUDE.md
+  * Location in project `./CLAUDE.md or ./.claude/CLAUDE.md`
   * [Example](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md)
 * Modes
 * Context
@@ -14,3 +15,7 @@
 
 ## References
 * [Best practices with Claude Code](https://code.claude.com/docs/en/best-practices)
+* [How Claude remembers your project](https://code.claude.com/docs/en/memory)
+  * CLAUDE.md 
+  * Rules (`.claude/rules/`)
+  * Auto-memory
