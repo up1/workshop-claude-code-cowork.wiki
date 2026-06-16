@@ -9,8 +9,13 @@
 * CLAUDE.md
   * Location in project `./CLAUDE.md or ./.claude/CLAUDE.md`
   * [Example](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md)
+  * [Write an effective CLAUDE.md](https://code.claude.com/docs/en/best-practices#write-an-effective-claude-md)
 * Modes
 * Context
+* Tools or MCP
+* Plugins
+* Hooks
+* Subagent
 
 
 ## References
