@@ -25,3 +25,4 @@
   * Rules (`.claude/rules/`)
   * Auto-memory
 * [Choose a permission mode](https://code.claude.com/docs/en/permission-modes)
+* [How the cache is organized](https://code.claude.com/docs/en/prompt-caching#how-the-cache-is-organized)
