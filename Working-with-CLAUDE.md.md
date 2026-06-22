@@ -5,8 +5,6 @@
 
 ## Example of file `CLAUDE.md`
 ```
-# CLAUDE.md
-
 ## Project Overview
 
 A web frontend application. Update this section with your stack, purpose, and entry points.
