@@ -3,7 +3,7 @@
 * [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/tree/main/CLAUDE.md)
 
 
-## EXample of file `CLAUDE.md`
+## Example of file `CLAUDE.md`
 ```
 # CLAUDE.md
 
