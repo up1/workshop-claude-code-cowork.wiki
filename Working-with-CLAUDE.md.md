@@ -3,6 +3,16 @@
 * [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills/tree/main/CLAUDE.md)
 
 
+## The Golden Rules of File Management
+* **Keep it under 200 lines**
+  * Long files bloat the context window and dilute Claude's adherence to instructions
+* **Avoid obvious guidance**
+  * Delete generic rules like "write clean code" or things Claude can find via a quick grep
+* **Leverage progressive disclosure**
+  * Use `@path/to/file` pointers or directory-scoped `.claude/rules/` for complex sub-modules
+* **Evolve it organically**
+  * Do not guess rules upfront; add rigid rules whenever Claude makes a repeating mistake
+
 ## Example of file `CLAUDE.md`
 ```
 ## Project Overview
