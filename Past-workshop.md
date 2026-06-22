@@ -1,7 +1,7 @@
 
 
 * [demo-claude-code-20260617](https://github.com/up1/demo-claude-code-20260617)
-  * Agent skills
+  * Agent skills in folder `.claude/skills`
     * NuxtJS
     * Golang
   * Spec-based
