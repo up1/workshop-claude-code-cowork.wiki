@@ -105,3 +105,32 @@ Start the next session with: *"Read CONTEXT.md and continue where we left off."*
 - When in doubt about scope, ask before making sweeping changes
 - Run `npm run lint` after any significant code changes
 ```
+
+### Example 2
+```
+# CLAUDE.md
+
+## Project Context
+Brief 1-2 sentence description of the app goals and target users.
+
+## Tech Stack
+- Frontend: [e.g., Next.js 15, Tailwind, shadcn/ui]
+- Backend: [e.g., Node.js, Prisma, PostgreSQL]
+- Avoid: [e.g., Do not install external component libraries or state managers]
+
+## Core Commands
+- Dev Server: `npm run dev`
+- Run Tests: `npm run test` / `npm run test:watch`
+- Code Quality: `npm run lint` && `npm run typecheck`
+- Build Process: `npm run build`
+
+## Strict Guidelines
+- Architecture: Controllers must stay thin. Push database operations strictly into repositories.
+- Error Handling: All async functions must pass exceptions down to the central error middleware.
+- Test Driven: Every new feature addition MUST include a corresponding unit test file in `__tests__/`.
+- Safety: Never output, modify, or interact with Git writing commands (`git commit`, `git push`) unless requested explicitly.
+
+## Modular Rules Reference
+- For deep API development rules, see: `docs/architecture/api-spec.md`
+- For complex data schemas, see: `docs/architecture/db-schema.md`
+```
