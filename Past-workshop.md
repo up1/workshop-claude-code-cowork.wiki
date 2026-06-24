@@ -5,3 +5,5 @@
     * NuxtJS
     * Golang
   * Spec-based
+* [demo-ai-web-20260624](https://github.com/up1/demo-ai-web-20260624)
+  * NodeJS
