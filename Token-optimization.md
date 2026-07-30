@@ -339,3 +339,8 @@ Start claude code
 ```
 $ANTHROPIC_BASE_URL=http://localhost:8787 claude
 ```
+
+## 3. Improve claude code
+* Setting in files
+  * Global => `~/.claude/settings.json`
+  * Project/workspace => `.claude/settings.json`
