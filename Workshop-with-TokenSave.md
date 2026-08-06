@@ -3,6 +3,8 @@
 ## Install to AI Agent
 ```
 $tokensave install
+
+$tokensave doctor
 ```
 
 ## Indexing your project
