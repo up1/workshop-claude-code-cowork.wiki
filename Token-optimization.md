@@ -344,3 +344,36 @@ $ANTHROPIC_BASE_URL=http://localhost:8787 claude
 * Setting in files
   * Global => `~/.claude/settings.json`
   * Project/workspace => `.claude/settings.json`
+
+Example
+```
+{
+  "permissions": {
+    "deny": [
+      "mcp__claude*",
+      "mcp__tokensave*",
+      "Agent",
+      "Monitor",
+      "EnterWorktree",
+      "EnterPlanMode",
+      "ExitPlanMode",
+      "DesignSync",
+      "NotebookEdit",
+      "SendMessage",
+      "PushNotification",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "AskUserQuestion",
+      "CronCreate",
+      "CronDelete",
+      "CronList"
+    ]
+  },
+  "disableBundledSkills": true,
+  "disableWorkflows": true,
+  "disableRemoteControl": true,
+  "disableClaudeAiConnectors": true,
+  "disableArtifact": true
+}
+```
