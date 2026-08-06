@@ -10,3 +10,9 @@ $tokensave install
 $cd your-project
 $tokensave init
 ```
+
+## Update index
+```
+$tokensave sync
+$tokensave sync --force
+```
