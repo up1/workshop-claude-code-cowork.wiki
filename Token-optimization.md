@@ -2,7 +2,7 @@
 * If you measure it, you can improve it
 
 ## 1. Monitoring token usage
-* use command `/context`, `/usage`, `/statusline`
+* use command `/context`, `/usage`, `/statusline`, `/doctor`, `/compact`, `/clear`
 * See data file (jsonl) in folder `~/.claude/session`
 * use external monitoring tool `npx claude-spend`
 
