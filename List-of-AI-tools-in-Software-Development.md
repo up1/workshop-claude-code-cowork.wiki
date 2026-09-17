@@ -12,3 +12,5 @@
 * https://www.drawio.com/
 * https://mermaid.live/
 * [Database design](https://database.build/)
+
+## List of Agent Skills
