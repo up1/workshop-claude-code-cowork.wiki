@@ -40,6 +40,14 @@
 * C. By replacing unit tests entirely with direct LLM text evaluations
 * **D. By establishing unambiguous Markdown/Structured format specifications that serve as the single source of truth for generation and automated validation**
 
+## 7. In a Security-First SDLC workflow, how should static code analysis (SAST) and OWASP Top 10 guidelines be integrated into an AI Agent's execution harness ?
+
+* **A. By interated security linters in the loop and requiring the agent to parse SAST error outputs to repair vulnerabilities automatically**
+* B. By restricting the agent to only writing SQL queries using raw string concatenation
+* C. By instructing the model in the prompt to 'never write vulnerable code' and skipping automated security scans
+* D. By running security scanners once a year during production retrospectives
+
+
 
 
 
