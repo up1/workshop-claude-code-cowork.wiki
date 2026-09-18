@@ -5,3 +5,11 @@
 * C. Providing interactive chat explanations of highlighted syntax error messages
 * **D. Autonomous execution of multi-step tool calls with self-correcting feedback loops**
 
+## 2. Which workflow oversight model represents a 'Human-on-the-loop' pattern during AI Agent execution across the SDLC(Software Development Life Cycle) ?
+
+* A. **The agent executes end-to-end tasks while a developer monitors asynchronously, intervening only when telemetry alerts indicate an anomaly**
+* B. The developer manually writes core logic while relying on the agent to generate unit test boilerplate synchronously
+* C. The agent pauses execution before every file write operation to request explicit terminal approval from the developer
+* D. The agent runs in a completely unmonitored production pipeline without log outputs or intervention points
+
+
