@@ -47,6 +47,14 @@
 * C. By instructing the model in the prompt to 'never write vulnerable code' and skipping automated security scans
 * D. By running security scanners once a year during production retrospectives
 
+## 8. An agent is tasked with building a feature based on a complex user flow. How should Mermaid sequence diagrams be utilized during spec breakdown ?
+
+* A. As binary assets stored in external image hosts to minimize LLM context token usage
+* B. As alternative syntax formats to replace database schema definition files
+* **C. As machine-readable structural specs to validate component interactions and API call sequences before coding**
+* D. As visual documentation meant strictly for human stakeholders after feature deployment
+
+
 
 
 
