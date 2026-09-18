@@ -19,5 +19,13 @@
 * C. Context Rot
 * D. Temperature Drift
 
+## 4. When working with Claude Code on large codebase repository refactoring, which practice demonstrates effective context and token management ?
+
+* A. Pasting full contents of all application files into every prompt turn to guarantee max precision
+* B. Disabling repository indexing and relying entirely on the agent's pre-training parameters
+* C. **Using .claudeignore/.gitignore to exclude build artifacts and utilizing /compact commands to clear irrelevant prompt history**
+* D. Setting context windows to infinite limits by increasing output token length flags
+
+
 
 
