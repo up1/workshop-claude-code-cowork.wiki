@@ -26,6 +26,14 @@
 * **C. Using `.claudeignore/.gitignore` to exclude build artifacts and utilizing `/compact` or `/clear` commands to clear irrelevant prompt history**
 * D. Setting context windows to infinite limits by increasing output token length flags
 
+## 5. In modular agent architecture, how should domain-specific Agent Skills (e.g., Frontend, Backend, Security) be structured to maximize agent performance ?
+
+* A. As hardcoded binary binaries embedded directly inside the underlying LLM weights
+* **B. As isolated, target skill files defining concise rules, specific tool permissions, and domain constraints**
+* C. As a single mega-prompt containing all security guidelines, frontend frameworks, and database schemas
+* D. As external shell scripts executed sequentially without LLM semantic evaluation
+
+
 
 
 
