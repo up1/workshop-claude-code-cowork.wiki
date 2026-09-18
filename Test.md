@@ -12,4 +12,12 @@
 * C. The agent pauses execution before every file write operation to request explicit terminal approval from the developer
 * D. The agent runs in a completely unmonitored production pipeline without log outputs or intervention points
 
+## 3. Engineering team notices that an AI coding agent frequently ignores crucial security rules buried in the middle of a massive context payload. What transformer phenomenon explains this issue ?
+
+* **A. Lost in the Middle**
+* B. Token Collapsing
+* C. Context Rot
+* D. Temperature Drift
+
+
 
