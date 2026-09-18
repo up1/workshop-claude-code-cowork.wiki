@@ -61,7 +61,12 @@
 * C. Prompt the AI agent directly to locate and refactor the buggy method in the codebase
 * D. Re-run the entire codebase prompt through a fresh agent session to regenerate the service
 
+## 10. An AI coding agent (Claude Code) gets stuck in an infinite debugging loop, repeatedly modifying the same file to fix a failing test. What CLI agent debugging practice breaks this loop effectively ?
 
+* A. Increasing the model temperature parameter to maximum to encourage highly creative code generation
+* B. Doubling the maximum token output generation limit to allow longer code dumps
+* C. Deleting the unit test file so the agent evaluation passes successfully without error output
+* **D. Interrupting execution, passing compiler/test stderr logs into context, and instructing the agent to state assumptions before editing**
 
 
 
