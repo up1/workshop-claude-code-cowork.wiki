@@ -33,6 +33,14 @@
 * C. As a single mega-prompt containing all security guidelines, frontend frameworks, and database schemas
 * D. As external shell scripts executed sequentially without LLM semantic evaluation
 
+## 6. How does Spec-Driven Development (SDD) reduce hallucination and context drift during the feature implementation phase ?
+
+* A. By converting all natural language requirements directly into binary machine code
+* B. By executing live user interview prompts during code synthesis loops
+* C. By replacing unit tests entirely with direct LLM text evaluations
+* **D. By establishing unambiguous Markdown/Structured format specifications that serve as the single source of truth for generation and automated validation**
+
+
 
 
 
