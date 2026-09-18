@@ -23,7 +23,7 @@
 
 * A. Pasting full contents of all application files into every prompt turn to guarantee max precision
 * B. Disabling repository indexing and relying entirely on the agent's pre-training parameters
-* C. **Using .claudeignore/.gitignore to exclude build artifacts and utilizing /compact commands to clear irrelevant prompt history**
+* C. **Using `.claudeignore/.gitignore` to exclude build artifacts and utilizing `/compact` or `/clear` commands to clear irrelevant prompt history**
 * D. Setting context windows to infinite limits by increasing output token length flags
 
 
