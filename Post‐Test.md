@@ -54,6 +54,13 @@
 * **C. As machine-readable structural specs to validate component interactions and API call sequences before coding**
 * D. As visual documentation meant strictly for human stakeholders after feature deployment
 
+## 9. When a bug is discovered in a production feature built using Spec-Driven Development (SDD), what is the correct first step in the engineering workflow before modifying any code ?
+
+* A. Ask the AI agent to draft a unit test in the testing framework bypassing the specification
+* **B. Update the feature scenario or spec file to capture the missing edge-case constraint**
+* C. Prompt the AI agent directly to locate and refactor the buggy method in the codebase
+* D. Re-run the entire codebase prompt through a fresh agent session to regenerate the service
+
 
 
 
