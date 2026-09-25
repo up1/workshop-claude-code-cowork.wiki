@@ -1,7 +1,9 @@
 # List of workshops
+* [Expense](https://github.com/up1/workshop-expense-management/)
 * [Register](https://github.com/up1/workshop-registration-page)
   * NodeJS Skill
   * Playwright Skill
+  * OWASP Skill
 * [Tips :: Claude Code](https://github.com/up1/tips-claude-code-202608)
   * Token counting
   * Agent context
