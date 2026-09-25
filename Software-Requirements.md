@@ -14,3 +14,6 @@ Check Claude Code CLI in command line
 claude
 ```
 
+6. [Claude Pricing](https://claude.com/pricing)
+* ใช้ตั้งแต่ Pro ขึ้นไป 
+
