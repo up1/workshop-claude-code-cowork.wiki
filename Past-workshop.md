@@ -1,5 +1,7 @@
-
-
+# Past workshops
+* [Register form](https://github.com/up1/workshop-registration-page)
+  * NodeJS
+  * Playwright
 * [demo-claude-code-20260617](https://github.com/up1/demo-claude-code-20260617)
   * Agent skills in folder `.claude/skills`
     * NuxtJS
