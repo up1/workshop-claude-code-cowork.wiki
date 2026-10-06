@@ -1,6 +1,9 @@
 # Token optimization
 * If you measure it, you can improve it
 
+## 0. Token count of Anthropic's Models
+* https://github.com/up1/tips-claude-code-202608/tree/main/token-count
+
 ## 1. Monitoring token usage
 * use command `/context`, `/usage`, `/statusline`, `/doctor`, `/compact`, `/clear`
 * See data file (jsonl) in folder `~/.claude/session`
