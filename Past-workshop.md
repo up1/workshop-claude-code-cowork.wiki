@@ -2,6 +2,10 @@
 * [Register form](https://github.com/up1/workshop-registration-page)
   * NodeJS
   * Playwright
+* [Slip expense management](https://github.com/up1/workshop-expense-management)
+  * NodeJS
+  * SQLite
+  * Use Anthropic API
 * [demo-claude-code-20260617](https://github.com/up1/demo-claude-code-20260617)
   * Agent skills in folder `.claude/skills`
     * NuxtJS
