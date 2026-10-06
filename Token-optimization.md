@@ -14,7 +14,7 @@
 
 Structure of proxy
 ```
-[claude code] --> [proxy] -> [LLM privider]
+[claude code] --> [proxy] -> [LLM provider]
 ```
 
 File `proxy.mjs`
