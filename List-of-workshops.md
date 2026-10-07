@@ -1,4 +1,7 @@
 # List of workshops
+* [Flutter app](https://github.com/up1/workshop-flutter-claude)
+  * Flutter Skills
+  * Figma MCP
 * [Expense](https://github.com/up1/workshop-expense-management/)
 * [Register](https://github.com/up1/workshop-registration-page)
   * NodeJS Skill
