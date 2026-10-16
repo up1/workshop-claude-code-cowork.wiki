@@ -1,4 +1,7 @@
 # Past workshops
+* [Angular + Spring Boot 4](https://github.com/up1/demo-ai-web-20261015)
+  * Playwright :: UI test
+  * Bruno :: API test
 * [Register form](https://github.com/up1/workshop-registration-page)
   * NodeJS
   * Playwright
