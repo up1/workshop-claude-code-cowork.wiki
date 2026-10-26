@@ -1,4 +1,7 @@
 # List of workshops
+* [Review spec](https://github.com/up1/workshop-review-spec)
+  * Skills
+  * Hooks
 * [TDD flow](https://github.com/up1/workshop-ai-agent-tdd)
 * [Flutter app](https://github.com/up1/workshop-flutter-claude)
   * Flutter Skills
