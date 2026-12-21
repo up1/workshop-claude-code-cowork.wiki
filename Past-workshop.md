@@ -1,4 +1,7 @@
 # Past workshops
+* 2026/12/21
+  * [PHP + Laravel + NGINX + Docker](https://github.com/up1/demo-claude-php-web-docker)
+  * [NodeJS + EJS + SQLite](https://github.com/up1/demo-claude-nodejs-web)
 * [Angular + Spring Boot 4](https://github.com/up1/demo-ai-web-20261015)
   * Playwright :: UI test
   * Bruno :: API test
